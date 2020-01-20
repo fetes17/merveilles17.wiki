@@ -45,3 +45,13 @@ Je suis assez favorable à des séries hétérogènes, en fonction du type de d�
 En l'occurence, nous avons construit notre première série autour de l'année 1664, puis par type de document (imprimé/ périodique/ gravure/ estampe/ manuscrit/ archive) : est-ce que ça pourrait faire l'affaire ? 1664-imprimé-001 etc ? Mais je ne peux pas garantir que la prochaine étape fonctionne aussi à partir d'une année... Est-ce un problème ? Sinon directement par type de document.
 
 En tous cas je préfèrerais éviter d'essentialiser l'évènement, même dans les noms de fichiers...  
+
+# [FG]
+
+Au fait, **fetes17** ou **merveilles17** ?
+
+L’inventaire par année sujet (celle dont on parle, pas nécessairement l’année de publication je suppose) est un critère de classement couvrant. Pour chaque année, un numéro séquentiel au fur et à mesure des trouvailles semble fonctionnel. Par contre, on ne peut jamais être certain d’avoir fini une année. On peut ajouter le type de document comme critère second. Par exemple **fetes17_1604i_002** (i pour imprimé). Mais est-ce qu’une livraison de gazette ne risque pas de parler de deux années ? Est-ce que les saisons des spectacles fonctionnent bien en année civile ? En travaillant sur les registres de la comédies française d’Ancien-régime j’avais constaté qu’elle fonctionnait en année de Pâques avec une coupure annuelle à ce moment là. 
+
+Le découpage par type de document fonctionne bien aussi. Côté informatique, ce sera pratique, parce que les textes, les images seules, ou les images en séquences (manuscrits), ne demandent pas le même genre d’interfaces. 
+
+Point à retenir, on peut tout à fait changer d’avis en cours d’exercice si une classification commençait à mal fonctionner.
