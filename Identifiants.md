@@ -1,0 +1,35 @@
+Discussion en cours pour spécifier un motif d’identifiants 
+
+# [MR] 
+
+D’abord, nous n’avons pas de système d’identifiants clairs pour nos documents. Il faudrait qu’à chaque document nous puissions associer un identifiant unique (ces identifiants seront le nom de fichier odt, puis XML/TEI, puis page internet, puis dans la base…). Une idée de la manière dont nous pouvons procéder ?
+
+# [YD]
+
+Pour nommer les fichiers XML, j'utilise généralement un système qui renvoie à la source sur laquelle je travaille. Par exemple, pour tel manuscrit des lettres de Bussy, ça donne : fra_par_bnf_fra_24422 (pour France, Paris, BNF, Fonds Français, cote 24422). Le seul hic, c'est qu'avec un corpus très hétérogène, comme celui du projet, on risque de ne pas trop savoir ce qu'il y a dans le tiroir (sauf si des dossiers permettent de ranger les choses). Titrer en rapport à l'événement risque d'être difficile pour les périodiques ; la date de parution ne nous aiderait pas à davantage identifier (quand on a un livret publié en 74 pour une fête de 64... bon...) ; pas souvent de noms d'auteurs...
+
+# [FG]
+
+Si les sources sont diverses, j’imagine que les séries constituées ont une cohérence ? une complétude ? et peut-être même un ordre ? On pourrait dire que vous êtes en train de composer des livres, dans lesquels chaque pièce prend sa place selon un ordre pertinent à la série. Les identifiants seraient alors sous votre seule autorité éditoriale. Cela pourrait être quelque chose comme :
+
+**fetes17-{code “livre”}-{numéro séquentiel dans le “livre”}**
+
+# [GL] 
+
+**fetes17-(identifiant de l'événement)-(numéro du document relatif à l'événement)**
+
+ex : fetes17-100-001 (le nombre de chiffre ou le choix de lettres est à défnir)
+Ainsi nous ne sommes pas dépendants d'un titre, d'un nom ou d'une date qui peuvent changer ou encore qui n'existent pas pour certains documents.
+Il faudrait faire, pour nous un tableau de concordance avec les références de chaque document et les identifiants choisis. Je peux m'en charger en modifiant le tableau excel.
+
+# [FG] 
+
+Pour le code de série, il vaut mieux un nom court et mémorable plutôt qu’un nombre, ce sera plus facile de se repérer dans les fichiers et ce sera bon pour les URLs (référencement dans les moteurs de recherche) ex :
+
+**fetes17_ile-enchantee_001.xml** => **https://meshs.fr/fetes17/ile-enchantee/001**
+
+Est-ce que le nom d’un événement est le meilleur critère qui réunit une série ? Comment faire pour une livraison de gazette qui parle de plus d’un événement ? Vous dédoublez le texte ? Ce n’est pas un drame, la base peut très s’en accommoder, mais ce sont les exceptions que produisent une telle règle. Par ailleurs, c’est une loi statistique fréquente, est-ce que vous n’aurez pas de nombreux documents qui ne parlent que d’un événement ? Est-ce que cela n’aurait pas un sens de les grouper un peu, par exemple "versailles-1785-1715" ?
+
+**Piste —** Quand on fait l’édition complète de tous les articles d’un auteur 20e, le nom d’une revue importante (comme ici une gazette), permet de faire des premiers groupes ayant une cohérence et un ordre. Il reste ensuite beaucoup d’articles plus épars, qui sont réunis selon les critères pertinents selon l’œuvre (période historique, thématique), ici ce serait d’abord un événement important, puis un lieu ou une période pour ce qui reste à classer. On saurait alors que tout ce qui est "ile-enchantee" parle des Plaisirs de l'île Enchantée, sauf les articles de tel ou tel périodique. C’est la base qui rassemble tout ce qui concerne un événement.
+
+Cette approche suit l’ordre de dépouillement des fonds, et permet de diviser le travail. Les littéraires et les historiens s’approprient bien cette logique éditoriale. Elle peut éviter le découragement d’une base dont on ne voit jamais la fin.
