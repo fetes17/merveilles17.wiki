@@ -35,3 +35,13 @@ Est-ce que le nom d’un événement est le meilleur critère qui réunit une s�
 **Piste —** Quand on fait l’édition complète de tous les articles d’un auteur 20e, le nom d’une revue importante (comme ici une gazette), permet de faire des premiers groupes ayant une cohérence et un ordre. Il reste ensuite beaucoup d’articles plus épars, qui sont réunis selon les critères pertinents selon l’œuvre (période historique, thématique), ici ce serait d’abord un événement important, puis un lieu ou une période pour ce qui reste à classer. On saurait alors que tout ce qui est "ile-enchantee" parle des Plaisirs de l'île Enchantée, sauf les articles de tel ou tel périodique. C’est la base qui rassemble tout ce qui concerne un événement.
 
 Cette approche suit l’ordre de dépouillement des fonds, et permet de diviser le travail. Les littéraires et les historiens s’approprient bien cette logique éditoriale. Elle peut éviter le découragement d’une base dont on ne voit jamais la fin.
+
+# [MR]
+
+Notre démarche consiste à partir des documents, pas de l'évènement : je ne pense donc pas qu'il soit juste de construire des séries par évènement.
+
+Je suis assez favorable à des séries hétérogènes, en fonction du type de dépouillement adopté.
+
+En l'occurence, nous avons construit notre première série autour de l'année 1664, puis par type de document (imprimé/ périodique/ gravure/ estampe/ manuscrit/ archive) : est-ce que ça pourrait faire l'affaire ? 1664-imprimé-001 etc ? Mais je ne peux pas garantir que la prochaine étape fonctionne aussi à partir d'une année... Est-ce un problème ? Sinon directement par type de document.
+
+En tous cas je préfèrerais éviter d'essentialiser l'évènement, même dans les noms de fichiers...  
