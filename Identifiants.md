@@ -28,6 +28,8 @@ Pour le code de série, il vaut mieux un nom court et mémorable plutôt qu’un
 
 **fetes17_ile-enchantee_001.xml** => **https://meshs.fr/fetes17/ile-enchantee/001**
 
+Préfixe, **fetes17** ou **merveilles17** ?
+
 Est-ce que le nom d’un événement est le meilleur critère qui réunit une série ? Comment faire pour une livraison de gazette qui parle de plus d’un événement ? Vous dédoublez le texte ? Ce n’est pas un drame, la base peut très s’en accommoder, mais ce sont les exceptions que produisent une telle règle. Par ailleurs, c’est une loi statistique fréquente, est-ce que vous n’aurez pas de nombreux documents qui ne parlent que d’un événement ? Est-ce que cela n’aurait pas un sens de les grouper un peu, par exemple "versailles-1785-1715" ?
 
 **Piste —** Quand on fait l’édition complète de tous les articles d’un auteur 20e, le nom d’une revue importante (comme ici une gazette), permet de faire des premiers groupes ayant une cohérence et un ordre. Il reste ensuite beaucoup d’articles plus épars, qui sont réunis selon les critères pertinents selon l’œuvre (période historique, thématique), ici ce serait d’abord un événement important, puis un lieu ou une période pour ce qui reste à classer. On saurait alors que tout ce qui est "ile-enchantee" parle des Plaisirs de l'île Enchantée, sauf les articles de tel ou tel périodique. C’est la base qui rassemble tout ce qui concerne un événement.
