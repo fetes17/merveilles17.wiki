@@ -55,3 +55,15 @@ L’inventaire par année sujet (celle dont on parle, pas nécessairement l’an
 Le découpage par type de document fonctionne bien aussi. Côté informatique, ce sera pratique, parce que les textes, les images seules, ou les images en séquences (manuscrits), ne demandent pas le même genre d’interfaces. Par contre, cela dépende de la volumétrie que vous projetez, mais on peut avoir besoin d’un critère supplémentaire pour ne pas s’y perdre. Pour un périodique, un code pour le titre fonctionne très bien, pour le reste je ne vois pas encore.
 
 Point à retenir, on peut tout à fait changer d’avis en cours d’exercice si une classification commençait à mal fonctionner.
+
+[MR]
+
+Merveilles17 est le nom du projet : peut-être vaut-il mieux garder celui-là ? Fêtes17, c'était pour créer une organisation sur GitHub, et comme je n'ai pas bien saisi la différence entre projet et organisation... Bref, plutôt Merveilles17.
+
+Du coup, partons sur les types de documents, en précisant : 
+- périodiques : titre + date de la livraison ? Merveilles17_pGazette166405
+- livres imprimés : on peut compléter avec l'éditeur et l'année (de l'édition ? de l'évènement ?) + un numéro ? Merveilles17_iBallard1664_01
+- Gravures imprimées : graveur + année de l'évènement ? Merveilles17_grSylvestre1664_01
+- Et pour les dessins et les documents d'archive, une côte ? 
+
+Je peux essayer de voir ce que ça donnerait en renseignant le tableau.
