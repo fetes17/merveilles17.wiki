@@ -76,11 +76,11 @@ Au sens GitHub, l’organisation permet de couvrir plus d’un projet, cela peut
 
 Comme les identifiants deviendront des URLs, il faut vraiment éviter les majuscules et les accents. On peut dire que le tiret bas _ deviendra un / dans une url. Le tiret milieu - est librement utilisable comme séparateur. Propositions à tester
 
-* merveilles17_{type document}_{nom court}_{m°}
+* merveilles17_{type document}_{nom court}_{n°}
 * gazettes et autres périodiques — merveilles17_p_{titre court du périodique}{date de livraison}_{m°}, merveilles17_p_gazette166405_01
-* imprimés non périodiques — merveilles17_i_{nom court}{date de publication}_{m°}, merveilles17_i_baillard1664_01 ; le nom court peut être l’éditeur ou l’auteur, ce qui serait le plus proverbial, le plus mémorable.
-* gravures — merveilles17_i_{auteur}{date de publication}_{m°}, merveilles17_gr_sylvestre1664_01 ; la date de l’événement représenté relève plutôt de l’indexation sujet selon votre projet, pas de l’identification du document.
-* archives — merveilles17_i_{code fonds}{cote}_{m°} : le code de fonds peut être local au projet, il doit être compris de l’équipe, la cote doit suffire à retrouver à retrouver la pièce une fois le fonds connu.
+* imprimés non périodiques — merveilles17_i_{nom court}{date de publication}_{n°}, merveilles17_i_baillard1664_01 ; le nom court peut être l’éditeur ou l’auteur, ce qui serait le plus proverbial, le plus mémorable.
+* gravures — merveilles17_i_{auteur}{date de publication}_{n°}, merveilles17_gr_sylvestre1664_01 ; la date de l’événement représenté relève plutôt de l’indexation sujet selon votre projet, pas de l’identification du document.
+* archives — merveilles17_i_{code fonds}{cote}_{n°} : le code de fonds peut être local au projet, il doit être compris de l’équipe, la cote doit suffire à retrouver à retrouver la pièce une fois le fonds connu.
 
 Point à retenir, ce qui s’appelle ici {nom court} n’a pas besoin d’être unique dans le monde entier, il doit juste suffire à l’équipe pour s’y retrouver et être sans doublons. Lettres et chiffres se distinguent bien, en cas de mots composés, le tiret - est nécessaire. 
 
