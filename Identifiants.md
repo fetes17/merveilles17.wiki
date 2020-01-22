@@ -84,3 +84,7 @@ Comme les identifiants deviendront des URLs, il faut vraiment éviter les majusc
 
 Point à retenir, ce qui s’appelle ici {nom court} n’a pas besoin d’être unique dans le monde entier, il doit juste suffire à l’équipe pour s’y retrouver et être sans doublons. Lettres et chiffres se distinguent bien, en cas de mots composés, le tiret - est nécessaire. 
 
+# [MR]
+
+Ça me semble parfait. Gaëlle, Yohann, Christophe, ça vous convient ?
+On teste en complétant le tableau ?
