@@ -88,3 +88,7 @@ Point à retenir, ce qui s’appelle ici {nom court} n’a pas besoin d’être 
 
 Ça me semble parfait. Gaëlle, Yohann, Christophe, ça vous convient ?
 On teste en complétant le tableau ?
+
+# [YD]
+
+C'est bon pour moi !
